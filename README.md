@@ -28,9 +28,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Introduction 
+## Introduction +
+This project analyzes the page views for Wikipedia in the last 6 years (2020-2026) for 6 different holidays (New Years, Lunar New Year, Diwali, Halloween, Thanksgiving, and Christmas). My motivation for this analysis is to look at page view trends throughout the year, in comparison to different years, and any trends before, during, and after each holiday.
 
-## Repository Structure
+## Repository Structure +
 - A5.ipynb: outline for project work, contains xyz
 - A7.ipynb: final project work containing all necessary information for rerunning the analysis with code and research questions
 - **Need to add folder that will contain all data files**
@@ -39,44 +40,35 @@ SOFTWARE.
     - addtl_holiday_pageviews.csv
 - LICENSE
 - README.md
-## Data Sources Used
+
+## Data Sources Used +
 - All data files can be found in the 'data' folder
 - All data used in this analysis comes from [Wikipedia Pageview Analysis](https://pageviews.wmcloud.org/). The license for this data states
 ...
 - The dataset I used in this analysis contains page view counts from 01/01/2020 to 01/01/2026 for Christmas, New Year, Lunar New Year, Halloween, Diwali, and Thanksgiving.
+- Include step-by-step instructions on how the raw data was obtained
+- Include all data fields and a description of what they represent
+- A description of how the data was collected, or a link to that description?
+- Data was downloaded through [link] + explain steps for obtaining the same data with criteria
+- In the search / article search bar, put in the holiday names exactly (..., ..., ...)
+- Put the search range from 01/01/2020 to 01/01/2026
 
 ## Questions I asked
 1.  Which holiday has the highest peak?
 2.  How do the view count trends compare for each holiday through a calendar year?
 3.  How quickly do view counts drop after a peak for a holiday? How significant is that drop relative to its baseline level throughout the year and in comparison to previous years?
 
-## Limitations
+## Limitations +
 - View count data comes is limited to the search criteria when pulling the data, meaning the counts are only relevant to the date and article names, also only pulls from Wikipedia and may not be a full representative of all web search data and trends
 
-## How to re-run
-### Obtaining raw data
+## How to re-run +
 ### How to re-run the notebook
 - Obtaining the data (how to obtain the data, probably put here or under "Data sources used")
 - Open which file, run all cells, needs EX: (Open `A1.ipynb` and run all cells (needs `requests`, `pandas`, `matplotlib`)
-
-
-Does the README contain…
-
-A list of all data fields and descriptions of what they represent?
-- Date: date of daily recorded page view for a holiday page on Wikipedia
-- Everything else: holiday names
-
-Where the data came from?
-- Wikipedia Pageviews Analysis (already in the header)
-
-A description of how the data was collected, or a link to that description?
-- Data was downloaded through [link] + explain steps for obtaining the same data with criteria
-- In the search / article search bar, put in the holiday names exactly (..., ..., ...)
-- Put the search range from 01/01/2020 to 01/01/2026
 - 
 
 A description of any manual operations (e.g. pre-processing, munging) performed on the “raw” data? 
-- 
+- Should probably include a method on removing potential automated counts (peak of New Year for 2024?)
 
 Descriptions of what operations all code files perform?
 - 
@@ -84,14 +76,10 @@ Descriptions of what operations all code files perform?
 The overall order of execution of the files in the repo?
 - 
 
-Links to any external resources (e.g. externally hosted datasets, metadata descriptions, contact information) that may be necessary for reproducing or validating the analysis?
-- 
-
 Any graphs that are published in the article?
 - 
 
-- Steps into how the data was downloaded and pulled into a CSV file
-
+---Prompt---
 
 Check my README against these requirements and suggest specific improvements. Don't rewrite it for me.
 
