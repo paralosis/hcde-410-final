@@ -31,27 +31,20 @@ SOFTWARE.
 ## Introduction +
 This project analyzes the page views for Wikipedia in the last 6 years (2020-2026) for 6 different holidays (New Years, Lunar New Year, Diwali, Halloween, Thanksgiving, and Christmas). My motivation for this analysis is to look at page view trends throughout the year, in comparison to different years, and any trends before, during, and after each holiday.
 
-## Repository Structure +
-- A5.ipynb: outline for project work, contains xyz
-- A7.ipynb: final project work containing all necessary information for rerunning the analysis with code and research questions
-- **Need to add folder that will contain all data files**
-    - holiday_pageviews.csv: data of total page views for each holiday from January 1st of 2020 to 2026
-    - christmas_pageviews.csv
-    - addtl_holiday_pageviews.csv
-- LICENSE
-- README.md
+## Repository Structure
+'''
+hcde-410-final
+├── A5.ipynb # outline for project work
+├── A7.ipynb # final project report
+├── README.md
+├── holiday_pageviews.csv # raw data of page views
+├── holiday_table.csv # summary table
+├── holiday_trends.png
+├── total_views.png
+'''
 
-## Data Sources Used +
-- All data files can be found in the 'data' folder
-- All data used in this analysis comes from [Wikipedia Pageview Analysis](https://pageviews.wmcloud.org/). The license for this data states
-...
-- The dataset I used in this analysis contains page view counts from 01/01/2020 to 01/01/2026 for Christmas, New Year, Lunar New Year, Halloween, Diwali, and Thanksgiving.
-- Include step-by-step instructions on how the raw data was obtained
-- Include all data fields and a description of what they represent
-- A description of how the data was collected, or a link to that description?
-- Data was downloaded through [link] + explain steps for obtaining the same data with criteria
-- In the search / article search bar, put in the holiday names exactly (..., ..., ...)
-- Put the search range from 01/01/2020 to 01/01/2026
+## Data Sources Used
+All data used in this analysis comes from [Wikipedia Pageview Analysis](https://pageviews.wmcloud.org/) and is labelled as 'holiday_pageviews.csv' in this project, which shows the dates in the first column to show daily views under each holiday.
 
 ## Questions I asked
 1.  Which holiday has the highest peak?
@@ -63,6 +56,14 @@ This project analyzes the page views for Wikipedia in the last 6 years (2020-202
 
 ## How to re-run +
 ### How to re-run the notebook
+To obtain the same dataset used for this project, enter the following criteria for Wikipedia Pageview Analysis:
+- Set the date range from 01/01/2020 to 01/01/2026
+- Enter the 6 holidays into the page names search bar in the following order; Christmas, New Year, Lunar New Year, Halloween, Diwali, and Thanksgiving.
+- Date type: Daily
+- Project: en.wikipedia.org
+- Platform: All
+- Agent: User
+Then download as a csv file to be used for this analysis. Once downloaded, the csv file will show the dates in the first column to show daily views under each holiday.
 - Obtaining the data (how to obtain the data, probably put here or under "Data sources used")
 - Open which file, run all cells, needs EX: (Open `A1.ipynb` and run all cells (needs `requests`, `pandas`, `matplotlib`)
 - 
