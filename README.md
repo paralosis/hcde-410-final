@@ -54,8 +54,8 @@ All data used in this analysis comes from [Wikipedia Pageview Analysis](https://
 ## Limitations +
 - View count data comes is limited to the search criteria when pulling the data, meaning the counts are only relevant to the date and article names, also only pulls from Wikipedia and may not be a full representative of all web search data and trends
 
-## How to re-run +
 ### How to re-run the notebook
+#### Obtaining the data
 To obtain the same dataset used for this project, enter the following criteria for Wikipedia Pageview Analysis:
 - Set the date range from 01/01/2020 to 01/01/2026
 - Enter the 6 holidays into the page names search bar in the following order; Christmas, New Year, Lunar New Year, Halloween, Diwali, and Thanksgiving.
@@ -63,22 +63,16 @@ To obtain the same dataset used for this project, enter the following criteria f
 - Project: en.wikipedia.org
 - Platform: All
 - Agent: User
-Then download as a csv file to be used for this analysis. Once downloaded, the csv file will show the dates in the first column to show daily views under each holiday.
-- Obtaining the data (how to obtain the data, probably put here or under "Data sources used")
-- Open which file, run all cells, needs EX: (Open `A1.ipynb` and run all cells (needs `requests`, `pandas`, `matplotlib`)
-- 
+Then download as a csv file to be used for this analysis.
 
-A description of any manual operations (e.g. pre-processing, munging) performed on the “raw” data? 
-- Should probably include a method on removing potential automated counts (peak of New Year for 2024?)
+#### Re-running the notebook
+- Once the dataset has been downloaded, open `A1.ipynb` and run all cells. Make sure to have `pandas`, `matplotlib`, `numpy`
+- For step 2 of findings, analyze summary table for xyz
+- For step 3, analyze the graph for holiday with the highest count during peak days
+- For part 4, analyze the graphs for 
 
-Descriptions of what operations all code files perform?
-- 
-
-The overall order of execution of the files in the repo?
-- 
-
-Any graphs that are published in the article?
-- 
+### AI Usage
+Claude AI was used in this project to help with the coding portions to analyze the dataset and how the code can be used to tie back to my project. Some example input would be "Using this CSV file, could you help code so that I can analyze the dataset based on these research questions? Do you have any questions for me before starting?". I also used AI to help me with checking this notebook file and README to make sure that I had all the necessary content and to help me structure my files.
 
 ---Prompt---
 
