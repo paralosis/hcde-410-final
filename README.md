@@ -73,7 +73,7 @@ Then download as a csv file as `holiday_pageviews.csv` to be used for this analy
 3. Open `A7.ipynb` and run all cells
 - For step 2 of findings, analyze how quickly page views drop by day 1 and 7 after a peak date, and the difference from day 1 to 7.
 - For step 3, analyze the graph for the holidays with the highest to lowest total views.
-- For part 4, analyze the graphs for 
+- For part 4, analyze the graphs for view trends before, during, and after a holiday. Also look at whether any of the holiday graphs go into the shaded area.
 
 ### AI Usage
 Claude AI was used in this project to help with the coding portions to analyze the dataset and how the code can be used to tie back to my project. Some example input would be "Using this CSV file, could you help code so that I can analyze the dataset based on these research questions? Do you have any questions for me before starting?". I also used AI to help me with checking this notebook file and README to make sure that I had all the necessary content and to help me structure my files, such as the prompt below. Additionally, I checked raw data files and did the analysis of the graphs myself.
